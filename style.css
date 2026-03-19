@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef1f5;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #d0f210, #fdd10d);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 38px;
+}
+
+/* Contenu */
+.container {
+    width: 85%;
+    margin: auto;
+    padding: 30px 0;
+}
+
+/* Sections */
+.section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #6610f2;
+}
+
+h3 {
+    color: #333;
+}
+
+/* Listes */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #1a1a1a;
+    color: white;
+    padding: 15px;
+}
